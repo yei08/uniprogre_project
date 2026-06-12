@@ -1,0 +1,13 @@
+# carpetas de compilación y entornos locales
+target/
+.git
+.gitignore
+.vscode/
+.idea/
+
+# archivos temporales de dependencias
+pom.xml.resolve.deps
+
+# logs y archivos del sistema
+*.log
+.DS_Store

@@ -1,0 +1,26 @@
+
+target/
+pom.xml.resolve.deps
+*.jar
+*.war
+
+
+
+.vscode/
+*.code-workspace
+
+
+.idea/
+*.iws
+*.iml
+*.ipr
+
+
+.metadata/
+.classpath
+.project
+.settings/
+
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db

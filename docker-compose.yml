@@ -1,0 +1,27 @@
+services:
+  uniproge-db:
+    image: postgres:15
+    container_name: uniproge-db
+    environment:
+      POSTGRES_DB: uniprogedb
+      POSTGRES_USER: uniproge
+      POSTGRES_PASSWORD: uniproge2025
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  uniproge-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: uniproge-api
+    depends_on:
+      - uniproge-db
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+    ports:
+      - "8080:8080"
+
+volumes:
+  pgdata:
